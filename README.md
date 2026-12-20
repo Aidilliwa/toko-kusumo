@@ -3,7 +3,7 @@ Modul Pencatatan Transaksi Penjualan — Kelompok 9.
 
 **Prototype online:** http://toko-kusumo.infinityfreeapp.com
 
-Login awal: `admin` / `admin123` (ganti setelah deploy).
+Login awal: `admin` / `admin123`
 
 ## Fitur
 - Login pengelola dan logout
