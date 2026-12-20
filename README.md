@@ -26,10 +26,7 @@ Login awal: `admin` / `admin123`
 | `Dockerfile` | Opsional, untuk deploy berbasis Docker |
 
 ## Anggota Kelompok 9
-• Muhammad Zizou Febkiano (2515061037)
-
-• Christian Jeremy Kusuma (2515061117)
-
-• Farrel Kusumo Abiansyah (2515061074)
-
-• M Aidil Affandy Liwa 	  (2515061077)
+- Muhammad Zizou Febkiano (2515061037)
+- Christian Jeremy Kusuma (2515061117)
+- Farrel Kusumo Abiansyah (2515061074)
+- M Aidil Affandy Liwa (2515061077)
