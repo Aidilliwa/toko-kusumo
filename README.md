@@ -54,6 +54,9 @@ PHP 8, MySQL (PDO), HTML/CSS/JavaScript. Tanpa framework.
 
 ## Anggota Kelompok 9
 • Muhammad Zizou Febkiano (2515061037)
+
 • Christian Jeremy Kusuma (2515061117)
+
 • Farrel Kusumo Abiansyah (2515061074)
+
 • M Aidil Affandy Liwa 	  (2515061077)
